@@ -13,7 +13,7 @@ To run the system see breif. More details are in description section.
 You have to have packages for VELME, to obtain them, there are on subject website:   
 [WUT VELMA](https://www.robotyka.ia.pw.edu.pl/redmine/projects/sterowania-i-symulacja-robotow-students-wiki/wiki/B1p_18Z)
 
-* clone repo to `src` your working directory
+* clone repo to `src` of your working directory
 * in your working directory: `source devel/setup.bash`
 * `roslaunch stero_velma proj2.launch`-staring robot
 * `rosrun velma_task_cs_ros_interface initialize_robot.py` -homing motors
@@ -43,14 +43,31 @@ Position of Velma and location of table and cabinet after running default launch
 ![](https://github.com/czogran/STERO-VELMA/blob/master/docs/PROJ2/proj2_0.png)
 
 ### DEFAULT CONFIGURATION
-Pictures below presents how Velma behaves during opening a cabinet
-![](https://github.com/czogran/STERO-VELMA/blob/master/docs/PROJ2/proj2_1.png)
-![](https://github.com/czogran/STERO-VELMA/blob/master/docs/PROJ2/proj2_2.png)
-![](https://github.com/czogran/STERO-VELMA/blob/master/docs/PROJ2/proj2_3.png)
-![](https://github.com/czogran/STERO-VELMA/blob/master/docs/PROJ2/proj2_4.png)
+Pictures below presents how Velma behaves during opening a cabinet   
+
+***
+Configuratio after launch
+![](https://github.com/czogran/STERO-VELMA/blob/master/docs/PROJ2/proj2_1.png)    
+
+Going to start position- hardcoded, only torso angle depends from cabinet location.
+![](https://github.com/czogran/STERO-VELMA/blob/master/docs/PROJ2/proj2_2.png)   
+
+Hand is going to cabinet. Finger touches surface of cabint's door.   
+![](https://github.com/czogran/STERO-VELMA/blob/master/docs/PROJ2/proj2_3.png)  
+
+Hand moves along cabinet's door to grab a handle.  
+![](https://github.com/czogran/STERO-VELMA/blob/master/docs/PROJ2/proj2_4.png)  
+
+Hand grabs a handle.   
 ![](https://github.com/czogran/STERO-VELMA/blob/master/docs/PROJ2/proj2_5.png)
+
+Pulling door.
 ![](https://github.com/czogran/STERO-VELMA/blob/master/docs/PROJ2/proj2_6.png)
+  
+Changing wrist angle to enable further movement.
 ![](https://github.com/czogran/STERO-VELMA/blob/master/docs/PROJ2/proj2_7.png)
+
+Doors open and hand goes away from doors.
 ![](https://github.com/czogran/STERO-VELMA/blob/master/docs/PROJ2/proj2_8.png)
 ![](https://github.com/czogran/STERO-VELMA/blob/master/docs/PROJ2/proj2_9.png)
 
