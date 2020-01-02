@@ -1,13 +1,14 @@
 ## TASK
 Thee task of this excercise was to make a program that's allows VELMA to open a door of cabinet. It shouldn't be hardcoded and VELMA should be able to open cabinets wherever it is on a table.      
 But there were some general assumtions to make task doable:   
-* cabinet's height is constant.
+* Cabinet's height is constant.
 * There is no extra obstacles
 * It works only in certain range of cabinet's rotation
 * Cabinet  handle is ind range of Velma hand- no need to push/ pull cabinet
 
 
 ## HOW TO LAUNCH
+To run the system see breif. More details are in description section.   
 ## BRIEF
 You have to have packages for VELME, to obtain them, there are on subject website:   
 [WUT VELMA](https://www.robotyka.ia.pw.edu.pl/redmine/projects/sterowania-i-symulacja-robotow-students-wiki/wiki/B1p_18Z)
@@ -19,18 +20,30 @@ You have to have packages for VELME, to obtain them, there are on subject websit
 * `rosrun stero_velma proj2` - starting project scripts
 
 ## DESCRIPTION
-There was a written a launch file `[proj2.launch](https://github.com/czogran/STERO-VELMA/blob/master/launch/proj2.launch)` to make it easier to launch every time without a need to open a dozen of new terminals. This launch 
+There was written a launch file `[proj2.launch](https://github.com/czogran/STERO-VELMA/blob/master/launch/proj2.launch)` to make it easier to launch every time without a need to open a dozen of new terminals. This launch file includes:
+* Cleanup of shared memory communication channels
+* Running the simulated system with predefinied world
+* Running Gazebo Client
+* Running planner
+* Octomap with offline, made previusly map
+* Position of cabinet and cabinet's door   
+User also have to home motors after a `proj2.launch` finishes launching it's components.  
+And after homotor's are homed with success a script `proj2` can be launched.
+
 
 ## HOW DOES IT WORKS
 
 
 ## EXAMPLE
+In this point there are two examples how systems works. You can see a offline map in rviz in default configuration.    
+First example shows how robot behaves in defaulr situation.   
+Second presents how robot behaves when cabinet is moved to another location. This example shows that solution wasn't hardcoded only for one specific solution but can also run in many cases.
 ### POSITION AFTER LAUNCH
-
+Position of Velma and location of table and cabinet after running default launch file.   
 ![](https://github.com/czogran/STERO-VELMA/blob/master/docs/PROJ2/proj2_0.png)
 
 ### DEFAULT CONFIGURATION
-
+Pictures below presents how Velma behaves during opening a cabinet
 ![](https://github.com/czogran/STERO-VELMA/blob/master/docs/PROJ2/proj2_1.png)
 ![](https://github.com/czogran/STERO-VELMA/blob/master/docs/PROJ2/proj2_2.png)
 ![](https://github.com/czogran/STERO-VELMA/blob/master/docs/PROJ2/proj2_3.png)
