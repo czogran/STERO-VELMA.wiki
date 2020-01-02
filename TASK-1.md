@@ -13,11 +13,11 @@ To run a task this commands should be used in your package:
 ### CIRCLE
 ![](https://github.com/czogran/STERO-VELMA/blob/master/docs/EXCERCISE%201/circle_maker.png)
 ### HEXAGON
-![](https://github.com/czogran/STERO-VELMA/tree/master/docs/EXCERCISE%201/heksa.png)
+![](https://github.com/czogran/STERO-VELMA/blob/master/docs/EXCERCISE%201/heksa.png)
 ### SQUARE
-![](https://github.com/czogran/STERO-VELMA/tree/master/docs/EXCERCISE%201/rviz_screenshot_2019_12_05-22_51_18.png)
-![](https://github.com/czogran/STERO-VELMA/tree/master/docs/EXCERCISE%201/sqaure.png)
-![](https://github.com/czogran/STERO-VELMA/tree/master/docs/EXCERCISE%201/square1.png)
+![](https://github.com/czogran/STERO-VELMA/blob/master/docs/EXCERCISE%201/rviz_screenshot_2019_12_05-22_51_18.png)
+![](https://github.com/czogran/STERO-VELMA/blob/master/docs/EXCERCISE%201/sqaure.png)
+![](https://github.com/czogran/STERO-VELMA/blob/master/docs/EXCERCISE%201/square1.png)
 
 
 
