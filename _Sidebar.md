@@ -3,3 +3,4 @@
 ##  [TASK 1](https://github.com/czogran/STERO-VELMA/wiki/TASK-1)
 ## [TASK 2](https://github.com/czogran/STERO-VELMA/wiki/TASK-2)
 # [PROJECT 1](https://github.com/czogran/STERO-VELMA/wiki/PROJECT-1)
+# [PROJECT 2](https://github.com/czogran/STERO-VELMA/wiki/PROJECT-2)
