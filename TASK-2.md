@@ -33,19 +33,19 @@ Velma moves her head left and right few times. Try to move once left and right w
 ## EXAMPLE
 ### INITIAL CONFIGURATION
 There was only a table visible by velma after start. And a pyramid discovered by laser was put off undiscovered points pool.
-![](https://github.com/PW-EITI-STERO-19Z/velma_STERO-19Z-Pawel-Rawicki/blob/master/docs/EXCERCISE%201/task2_start2.png)
-![](https://github.com/PW-EITI-STERO-19Z/velma_STERO-19Z-Pawel-Rawicki/blob/master/docs/EXCERCISE%201/task2_start.png)
+![](https://github.com/czogran/STERO-VELMA/blob/master/docs/EXCERCISE%201/task2_start2.png)
+![](https://github.com/czogran/STERO-VELMA/blob/master/docs/EXCERCISE%201/task2_start.png)
 
 
 ### DISCOVERING ENVIRONMENT
 Some of phases of Velma movement.
-![](https://github.com/PW-EITI-STERO-19Z/velma_STERO-19Z-Pawel-Rawicki/blob/master/docs/EXCERCISE%201/task2_1.png)
-![](https://github.com/PW-EITI-STERO-19Z/velma_STERO-19Z-Pawel-Rawicki/blob/master/docs/EXCERCISE%201/task2_2.png)
-![](https://github.com/PW-EITI-STERO-19Z/velma_STERO-19Z-Pawel-Rawicki/blob/master/docs/EXCERCISE%201/task2_3.png)
+![](https://github.com/czogran/STERO-VELMA/blob/master/docs/EXCERCISE%201/task2_1.png)
+![](https://github.com/czogran/STERO-VELMA/blob/master/docs/EXCERCISE%201/task2_2.png)
+![](https://github.com/czogran/STERO-VELMA/blob/master/docs/EXCERCISE%201/task2_3.png)
 
 ### ENVIRONMENT DISCOVERED
 There are still some undiscovered places. Some of them was under a table so they weren't visible.   
 Some of them were hidden by hands.    
 And some are behind a beer which was lelf on a table.
-![](https://github.com/PW-EITI-STERO-19Z/velma_STERO-19Z-Pawel-Rawicki/blob/master/docs/EXCERCISE%201/task2_4.png)
-![](https://github.com/PW-EITI-STERO-19Z/velma_STERO-19Z-Pawel-Rawicki/blob/master/docs/EXCERCISE%201/task2_5.png)
+![](https://github.com/czogran/STERO-VELMA/blob/master/docs/EXCERCISE%201/task2_4.png)
+![](https://github.com/czogran/STERO-VELMA/blob/master/docs/EXCERCISE%201/task2_5.png)
