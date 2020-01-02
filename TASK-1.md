@@ -11,7 +11,7 @@ To run a task this commands should be used in your package:
 * `rosrun stero_velma lab1_task1.py`
 ## EXAMPLES
 ### CIRCLE
-![](https://github.com/czogran/STERO-VELMA/tree/master/docs/EXCERCISE%201/circle_maker.png)
+![](https://github.com/czogran/STERO-VELMA/blob/master/docs/EXCERCISE%201/circle_maker.png)
 ### HEXAGON
 ![](https://github.com/czogran/STERO-VELMA/tree/master/docs/EXCERCISE%201/heksa.png)
 ### SQUARE
