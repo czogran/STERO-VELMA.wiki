@@ -1,0 +1,5 @@
+# [VELMA](https://github.com/PW-EITI-STERO-19Z/velma_STERO-19Z-Pawel-Rawicki/wiki/VELMA)
+# [EXCERCISE 1](https://github.com/PW-EITI-STERO-19Z/velma_STERO-19Z-Pawel-Rawicki/wiki/EXCERCISE-1)
+##  [TASK 1](https://github.com/PW-EITI-STERO-19Z/velma_STERO-19Z-Pawel-Rawicki/wiki/TASK-1)
+## [TASK 2](https://github.com/PW-EITI-STERO-19Z/velma_STERO-19Z-Pawel-Rawicki/wiki/TASK-2)
+# [PROJECT 1](https://github.com/PW-EITI-STERO-19Z/velma_STERO-19Z-Pawel-Rawicki/wiki/PROJECT-1)
