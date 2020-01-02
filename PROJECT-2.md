@@ -1,8 +1,25 @@
 ## TASK
+Thee task of this excercise was to make a program that's allows VELMA to open a door of cabinet. It shouldn't be hardcoded and VELMA should be able to open cabinets wherever it is on a table.      
+But there were some general assumtions to make task doable:   
+* cabinet's height is constant.
+* There is no extra obstacles
+* It works only in certain range of cabinet's rotation
+* Cabinet  handle is ind range of Velma hand- no need to push/ pull cabinet
 
 
 ## HOW TO LAUNCH
+## BRIEF
+You have to have packages for VELME, to obtain them, there are on subject website:   
+[WUT VELMA](https://www.robotyka.ia.pw.edu.pl/redmine/projects/sterowania-i-symulacja-robotow-students-wiki/wiki/B1p_18Z)
 
+* clone repo to `src` your working directory
+* in your working directory: `source devel/setup.bash`
+* `roslaunch stero_velma proj2.launch`-staring robot
+* `rosrun velma_task_cs_ros_interface initialize_robot.py` -homing motors
+* `rosrun stero_velma proj2` - starting project scripts
+
+## DESCRIPTION
+There was a written a launch file `[proj2.launch](https://github.com/czogran/STERO-VELMA/blob/master/launch/proj2.launch)` to make it easier to launch every time without a need to open a dozen of new terminals. This launch 
 
 ## HOW DOES IT WORKS
 
@@ -23,6 +40,11 @@
 ![](https://github.com/czogran/STERO-VELMA/blob/master/docs/PROJ2/proj2_7.png)
 ![](https://github.com/czogran/STERO-VELMA/blob/master/docs/PROJ2/proj2_8.png)
 ![](https://github.com/czogran/STERO-VELMA/blob/master/docs/PROJ2/proj2_9.png)
+
+
+
+### ANOTHER CONFIGURATION
+
 ![](https://github.com/czogran/STERO-VELMA/blob/master/docs/PROJ2/proj2_10.png)
 ![](https://github.com/czogran/STERO-VELMA/blob/master/docs/PROJ2/proj2_11.png)
 ![](https://github.com/czogran/STERO-VELMA/blob/master/docs/PROJ2/proj2_12.png)
@@ -30,7 +52,3 @@
 ![](https://github.com/czogran/STERO-VELMA/blob/master/docs/PROJ2/proj2_14.png)
 ![](https://github.com/czogran/STERO-VELMA/blob/master/docs/PROJ2/proj2_15.png)
 ![](https://github.com/czogran/STERO-VELMA/blob/master/docs/PROJ2/proj2_16.png)
-
-
-
-### ANOTHER CONFIGURATION
