@@ -45,59 +45,59 @@ There are following steps of Velma behaviour execute task:
 
 ## EXAMPLE
 Initial pose after launching gazebo.   
-![](https://github.com/PW-EITI-STERO-19Z/velma_STERO-19Z-Pawel-Rawicki/blob/master/docs/PROJ1/proj1.jpg)
+![](https://github.com/czogran/STERO-VELMA/blob/master/docs/PROJ1/proj1.jpg)
 
 Velma in start position.   
-![](https://github.com/PW-EITI-STERO-19Z/velma_STERO-19Z-Pawel-Rawicki/blob/master/docs/PROJ1/proj2.jpg)
+![](https://github.com/czogran/STERO-VELMA/blob/master/docs/PROJ1/proj2.jpg)
 
 
 Opening hand. At fist it was close before due fact planner doesn't count's finger tips so they can hit a table.
-![](https://github.com/PW-EITI-STERO-19Z/velma_STERO-19Z-Pawel-Rawicki/blob/master/docs/PROJ1/proj3.jpg)
+![](https://github.com/czogran/STERO-VELMA/blob/master/docs/PROJ1/proj3.jpg)
 
 
 Wrist angle adjusting.   
-![](https://github.com/PW-EITI-STERO-19Z/velma_STERO-19Z-Pawel-Rawicki/blob/master/docs/PROJ1/proj4.jpg)
+![](https://github.com/czogran/STERO-VELMA/blob/master/docs/PROJ1/proj4.jpg)
 
 
 Moving torso in direction of the beer.   
-![](https://github.com/PW-EITI-STERO-19Z/velma_STERO-19Z-Pawel-Rawicki/blob/master/docs/PROJ1/proj5.jpg)
+![](https://github.com/czogran/STERO-VELMA/blob/master/docs/PROJ1/proj5.jpg)
 
 
 Movig hand in direction of the beer.   
-![](https://github.com/PW-EITI-STERO-19Z/velma_STERO-19Z-Pawel-Rawicki/blob/master/docs/PROJ1/proj6.jpg)
+![](https://github.com/czogran/STERO-VELMA/blob/master/docs/PROJ1/proj6.jpg)
 
 
 Moving closer to the beer.   
-![](https://github.com/PW-EITI-STERO-19Z/velma_STERO-19Z-Pawel-Rawicki/blob/master/docs/PROJ1/proj7.jpg)
+![](https://github.com/czogran/STERO-VELMA/blob/master/docs/PROJ1/proj7.jpg)
 
 
 Grabbing the beer.   
-![](https://github.com/PW-EITI-STERO-19Z/velma_STERO-19Z-Pawel-Rawicki/blob/master/docs/PROJ1/proj8.jpg)
+![](https://github.com/czogran/STERO-VELMA/blob/master/docs/PROJ1/proj8.jpg)
 
 
 Going to start position.   
-![](https://github.com/PW-EITI-STERO-19Z/velma_STERO-19Z-Pawel-Rawicki/blob/master/docs/PROJ1/proj9.jpg)
+![](https://github.com/czogran/STERO-VELMA/blob/master/docs/PROJ1/proj9.jpg)
 
 Robot in start position, holding the beer.   
-![](https://github.com/PW-EITI-STERO-19Z/velma_STERO-19Z-Pawel-Rawicki/blob/master/docs/PROJ1/proj10.jpg)
+![](https://github.com/czogran/STERO-VELMA/blob/master/docs/PROJ1/proj10.jpg)
 
 Turning torso in direction of second table.   
-![](https://github.com/PW-EITI-STERO-19Z/velma_STERO-19Z-Pawel-Rawicki/blob/master/docs/PROJ1/proj11.jpg)
+![](https://github.com/czogran/STERO-VELMA/blob/master/docs/PROJ1/proj11.jpg)
 
 Robot turned in direction of second table.   
-![](https://github.com/PW-EITI-STERO-19Z/velma_STERO-19Z-Pawel-Rawicki/blob/master/docs/PROJ1/proj12.jpg)
+![](https://github.com/czogran/STERO-VELMA/blob/master/docs/PROJ1/proj12.jpg)
 
 
 Moving hand in direction of second table center.   
-![](https://github.com/PW-EITI-STERO-19Z/velma_STERO-19Z-Pawel-Rawicki/blob/master/docs/PROJ1/proj13.jpg)
+![](https://github.com/czogran/STERO-VELMA/blob/master/docs/PROJ1/proj13.jpg)
 
 
 Velma open's her hand.    
-![](https://github.com/PW-EITI-STERO-19Z/velma_STERO-19Z-Pawel-Rawicki/blob/master/docs/PROJ1/proj14.jpg)
+![](https://github.com/czogran/STERO-VELMA/blob/master/docs/PROJ1/proj14.jpg)
 
 
 Unfortunately the beer stays in hand even if hand is open.     
-![](https://github.com/PW-EITI-STERO-19Z/velma_STERO-19Z-Pawel-Rawicki/blob/master/docs/PROJ1/proj15.jpg)
+![](https://github.com/czogran/STERO-VELMA/blob/master/docs/PROJ1/proj15.jpg)
 
 
 
